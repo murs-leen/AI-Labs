@@ -18,7 +18,7 @@ def bidirectional_bfs(graph, start, goal, trace=False):
 
     while q1 and q2:
 
-        # ---- forward side ----
+        # forward side
         size = len(q1)
 
         if trace:
@@ -42,7 +42,7 @@ def bidirectional_bfs(graph, start, goal, trace=False):
         if meet:
             break
 
-        # ---- backward side ----
+        # backward side
         size = len(q2)
 
         if trace:
@@ -69,8 +69,8 @@ def bidirectional_bfs(graph, start, goal, trace=False):
     if not meet:
         return None, 0
 
-    if trace:
-        print("Met at:", meet)
+    # if trace:
+    print("Met at:", meet)
 
     # build path from start to meet
     path1 = []
@@ -107,6 +107,6 @@ path, hops = bidirectional_bfs(graph, "S", "T", trace=True)
 
 if path:
     print("\nFinal Path:", " -> ".join(path))
-    print("Number of hops:", hops)
+    print("Number of hops(edges):", hops)
 else:
     print("Path not found")

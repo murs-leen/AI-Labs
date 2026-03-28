@@ -1,8 +1,8 @@
 
-def dls(graph,start,goal,limit):
+def dls(graph, start, goal, limit):
 
     
-    def dfs(node,depth,path,visited):
+    def dfs(node, depth, path, visited):
 
         
         print(node,end=" ")
@@ -24,7 +24,7 @@ def dls(graph,start,goal,limit):
     return dfs(start,0,[start],set())
 
     
-def ids(graph,start,goal,max_depth):
+def ids(graph, start, goal, max_depth):
 
     for i in range(max_depth + 1):
         
